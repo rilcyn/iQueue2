@@ -1,0 +1,9 @@
+
+body { font-family: sans-serif; background: #111; color: #eee; margin: 0; padding: 0; }
+header { background: #222; padding: 1em; }
+nav a { color: #0ff; margin-right: 1em; }
+main { padding: 1em; }
+.card, .alert { margin: 1em 0; padding: 1em; background: #333; border-left: 5px solid #0ff; }
+img { border: 1px solid #555; margin-top: 1em; }
+.dark { background: #111; color: #eee; }
+.light { background: #fff; color: #111; }
